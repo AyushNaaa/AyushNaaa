@@ -12,7 +12,7 @@
 - prev. product + software dev @[localstudent](https://localstudent.com/), AI software engineer @[corall](https://corall.co/)
 - focused on applied development with agents, working on @[engram](https://engram-pi-ruddy.vercel.app/)
 - hackathon winner; [4x](https://devpost.com/ayushnarayanaswamy)
-- on the side I lift, play basketball, create content, swim and travel
+- on the side I lift, play basketball + volleyball, create content, game and travel
 - seeking winter 27' product/ai/data/swe internships
 
 <h3 align="center"> my stack </h3>
