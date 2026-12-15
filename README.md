@@ -13,7 +13,7 @@
 - focused on applied development with agents, working on @[engram](https://engram-pi-ruddy.vercel.app/)
 - hackathon winner; [4x](https://devpost.com/ayushnarayanaswamy)
 - on the side I lift, play basketball + volleyball, create content, game and travel
-- seeking winter 27' product/ai/data/swe internships
+- seeking fall 27' product/ai/swe internships
 
 <h3 align="center"> my stack </h3>
 
